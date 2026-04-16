@@ -1,0 +1,129 @@
+/* Rachel Reads CSS file */
+
+/* Coding for horizontal navigation bar modelled after https://www.w3schools.com/css/css_navbar_horizontal.asp */
+
+/* Coding for styling 'submit' link as a button modelled after https://www.w3schools.com/html/tryit.asp?filename=tryhtml_links_button_element */
+
+/* License note for font: accessed at https://www.dafont.com/fairydustb.font. This is a 100% free font. */
+
+/* License note for background image: available for free, unattributed use under https://pixabay.com/service/license-summary/ */
+
+@font-face {font-family: "FairyDustB";
+            src: url(fonts/FairyDustB.ttf);
+            font-weight: normal;
+            font-style: normal; }
+
+body { font-family: georgia, garamond, serif; 
+       font-size: 15px;
+       line-height: 1.5;
+       margin: 0;
+       padding: 0;
+       background: white url(images/websitebackground.jpg); }
+
+h1, h2, h3, h4 { font-family: "FairyDustB";
+             font-weight: normal;
+             font-style: normal; }
+
+.picrew-link {text-align: center; }
+
+input[type=text], select, textarea { width: 100%;
+                                     padding: 12px;
+                                     border: 1px solid #ccc;
+                                     border-radius: 4px;
+                                     box-sizing: border-box;
+                                     margin-top: 6px;
+                                     margin-bottom: 16px;
+                                     resize: vertical; }
+
+.submit-button {background-color: #663399;
+                color: white;
+                padding: 12px 20px;
+                border: none;
+                border-radius: 4px;
+                text-align: center;
+                text-decoration: none;
+                display: inline-block }
+
+.form {border-radius: 5px;
+            background-color: #fff0f5;
+            padding: 20px; }
+
+article {padding-left: 40px; 
+         padding-right: 40px; }
+
+.avatar {display: block; 
+         margin-left: auto;
+         margin-right: auto;
+         padding-top: 20px; }
+
+h1 {font-size: 160%; }
+
+h2 {font-size: 160%; 
+    text-align: center; }
+
+h3 {font-size: 250%; 
+    margin-bottom: 15px; } 
+
+h4 {font-size: 250%; 
+    margin-bottom: 15px; }
+
+/* the margin adds 15 pixels of space at the bottom of this text element. */
+
+p {margin: 0px; }
+
+ol {padding-left: 0;
+    margin-left: 30px; }
+
+a {color: #800080;
+   text-decoration: none; }
+
+a:hover, a:focus, a:active {color: #800080; }
+
+.submit-button a {color: white; }
+
+div#wrapper {width: 899px;
+             margin-left: auto; 
+             margin-right: auto;
+             margin-top: 10px;
+             margin-bottom: 10px;
+             background-color: #fff0f5;
+             background-repeat: repeat-y;
+             background-position: center;
+             background-attachment: scroll; }
+
+header {height: 200px; 
+        margin-bottom: 0px; }
+
+header h1, header p {text-indent: -9999999999px; }
+
+body.home header {background: white url(images/rachelreadsbanner.gif) no-repeat; }
+
+nav {margin: 0;
+     padding: 0; }
+
+nav ul { list-style-type: none;
+         margin: 0;
+         padding: 0;
+         overflow: hidden;
+         background-color: #dda0dd; 
+         display: flex;
+         justify-content: center;
+         font-family:"FairyDustB";
+         font-weight: normal;
+         font-style: normal;
+         font-size: 150%; }
+
+nav ul li { float: left; }
+
+nav ul li a { display: block;
+              color: #800080;
+              text-align: center;
+              padding: 14px 16px;
+              text-decoration: none; }
+
+footer {margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background-color: #dda0dd; 
+        display: flex;
+        justify-content: center; }
